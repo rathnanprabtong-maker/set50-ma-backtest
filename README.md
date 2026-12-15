@@ -1,1 +1,0 @@
-# set50-ma-backtest
